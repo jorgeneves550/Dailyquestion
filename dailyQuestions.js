@@ -8,7 +8,7 @@ const SHEET_SETUP = "setup";
 const WEBAPP_URL = "https://script.google.com/macros/s/AKfycbzB9_MnadXqRnSxzArs7kktsfq0zhogtRptFZFU7SCMuKqEPCcqTx4x5hGa_IaItGIS/exec"; // Após publicar o Web App
 
 /**********************************/
-/************************************* */
+/******************************** */
 const ss = SpreadsheetApp.openById(SPREADSHEET_ID)
 
 function sendDailyQuestions() {
