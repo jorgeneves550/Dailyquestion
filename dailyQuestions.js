@@ -1,4 +1,6 @@
 /*********CONFIGURAÇÔES*************/
+// Alteração feita via VS Code
+
 const SPREADSHEET_ID = '1vdfvoie8qtCLO7U_TforzxDchDl7Ultw7wEa76Ip3JE';
 const SHEET_QUESTIONS = "Questions";
 const SHEET_STUDENTS  = "Students";
